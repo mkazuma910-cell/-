@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101321">
+  <title>放置勇者 - Idle RPG</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game">
+
+    <header class="top-bar">
+      <div class="logo">⚔ 放置勇者</div>
+      <div class="resources">
+        <div class="resource">🪙 <span id="gold">0</span></div>
+        <div class="resource">💎 <span id="gems">0</span></div>
+      </div>
+    </header>
+
+    <section class="stage-card">
+      <div class="stage-info">
+        <span id="stage">STAGE 1</span>
+        <span id="enemyName">スライム</span>
+      </div>
+
+      <div class="battle-field">
+        <div class="character hero">
+          <div class="character-art" id="heroArt">🛡️</div>
+          <div class="character-name">勇者</div>
+          <div class="hp-bar"><div id="heroHpBar"></div></div>
+          <div class="hp-text" id="heroHp">100 / 100</div>
+        </div>
+
+        <div class="battle-effect" id="battleEffect">VS</div>
+
+        <div class="character enemy">
+          <div class="character-art" id="enemyArt">🟢</div>
+          <div class="character-name" id="enemyLabel">スライム</div>
+          <div class="hp-bar"><div id="enemyHpBar"></div></div>
+          <div class="hp-text" id="enemyHp">50 / 50</div>
+        </div>
+      </div>
+
+      <div class="battle-message" id="battleMessage">
+        勇者が冒険を始めた！
+      </div>
+    </section>
+
+    <section class="status-card">
+      <div class="section-title">勇者のステータス</div>
+      <div class="level-row">
+        <strong id="level">Lv.1</strong>
+        <span id="exp">EXP 0 / 20</span>
+      </div>
+      <div class="exp-bar"><div id="expBar"></div></div>
+
+      <div class="stats">
+        <div>⚔️ 攻撃力 <strong id="attack">10</strong></div>
+        <div>🛡️ 防御力 <strong id="defense">2</strong></div>
+        <div>❤️ 最大HP <strong id="maxHp">100</strong></div>
+        <div>💥 会心率 <strong id="critical">5%</strong></div>
+      </div>
+    </section>
+
+    <section class="menu-grid">
+      <button class="menu-button active" data-tab="battle">⚔️<span>冒険</span></button>
+      <button class="menu-button" data-tab="equipment">🛡️<span>装備</span></button>
+      <button class="menu-button" data-tab="gacha">🎁<span>召喚</span></button>
+      <button class="menu-button" data-tab="rebirth">🔄<span>転生</span></button>
+    </section>
+
+    <section class="content-card" id="content">
+      <div class="section-title">冒険の記録</div>
+      <p>勇者の冒険が始まります。</p>
+    </section>
+
+    <footer>
+      <span>放置勇者</span>
+      <span>あなたの冒険は続いていく...</span>
+    </footer>
+
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
